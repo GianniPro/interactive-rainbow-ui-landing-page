@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CSS -->
+    <link rel="stylesheet" href="./landing-page.css">
+    <!-- Icons -->
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css"
+    rel="stylesheet" />
+    <link rel="stylesheet" href="./assets/css/swiper-bundle.min.css" />
+
+    <title>Rainbow</title>
+</head>
+<body>
+
+    <header>
+        <nav id="myNavigation">
+
+            <div class="logo"><a href="">Rainbow</a></div>
+            
+            <div class="nav-list list-right">
+                <button class="theme-btn btn" id="theme-toggle-btn">
+                    <i class="ri-sun-line sun-icon"></i>
+                    <i class="ri-moon-line moon-icon"></i>
+                </button>
+                <button class="sign-up-div fancy-border btn">
+                    <a href="#" class="sign-up-btn screen-sm-hidden" onclick="openSignInModal()">
+                        <span>Sign In</span>
+                    </a>
+                </button>
+
+                <button id="openbtn" class="openbtn btn" onclick="openNav()"><i class="ri-menu-3-line"></i></button>
+
+                <div id="mySidenav" class="sidenav">
+                    <a href="javascript:void(0)" class="closebtn btn" onclick="closeNav()"><i class="ri-close-line"></i></a>
+                    <a href="#"><i class="ri-chat-3-line"></i> Terms &amp; Conditions</a>
+                    <a href="#"><i class="ri-video-line"></i> Privacy Policy</a>
+                    <a href="#"><i class="ri-account-pin-box-line"></i> About Us</a>
+                        <a href="#"><i class="ri-login-box-line"></i> Login</a>
+                </div>
+
+                
+            </div>
+        </nav>
+
+        <div class="header-tx-wrapper">
+            <div class="header-tx">
+                <h2>Welcome to <span>Rainbow</span></h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <br/> Quisquam, dicta suscipit!</p>
+            </div>
+            <div class="header-btn-container">
+                <button class="header-btn btn" onclick="openSignInModal()">Sign<span>_</span>In</button>
+            </div>
+        </div>
+
+        <div class="circles-container-wrapper">
+            <div id="circles-container"></div>
+        </div>
+
+    </header>
+
+    <!-- ========<<<<<<<<<<< Sign in Modal >>>>>>>>>========== -->
+    <section class="login-modal" id="login-modal">
+        <button href="javascript:void(0)" class="btn login-close-btn" onclick="closeSignInModal()"><i class="ri-close-line"></i></button>
+    <div class="login-sign-up-container">
+        <form class="form" id="login">
+            <h1 class="form__title">Sign In</h1>
+            <div class="form__message form__message--error"></div>
+            <div class="form__input-group">
+                <input type="text" class="form__input" autofocus placeholder="Username or email">
+                <div class="form__input-error-message"></div>
+            </div>
+            <div class="form__input-group">
+                <input type="password" class="form__input" autofocus placeholder="Password">
+                <div class="form__input-error-message"></div>
+            </div>
+            <button class="form__button" type="submit">Continue</button>
+            <p class="form__text">
+                <a href="#" class="form__link">Forgot your password?</a>
+            </p>
+            <p class="form__text">
+                <a class="form__link" href="./sign-up.html" id="linkCreateAccount">Don't have an account? Create account</a>
+            </p>
+        </form>
+        
+    </div>
+    </section>
+
+
+    <section class="doc-body">
+        <h3>Terms &amp; Conditions</h3>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Corrupti, sed unde aspernatur dolorum quaerat, error, soluta voluptatibus autem nisi iure perferendis consequatur expedita veritatis debitis alias quam quae iste omnis. Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi, dignissimos fuga! Nemo commodi explicabo, odit libero delectus pariatur unde eos dolorum at excepturi aliquam eveniet, voluptatem quisquam illo, corrupti asperiores? Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facilis cumque magni aliquid autem accusamus obcaecati rem quaerat numquam, debitis dolores. Exercitationem repellendus earum laudantium itaque? Sed ad modi incidunt harum voluptatem, qui dignissimos, rerum repellendus inventore amet mollitia velit id officia dolore quis reprehenderit doloremque suscipit autem. Voluptate, quis magni. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minus maiores omnis neque suscipit molestias, commodi sint, libero assumenda architecto a culpa laborum vitae nemo nam voluptates in perspiciatis? Dicta sed obcaecati provident blanditiis hic eaque, labore molestiae minus magnam sapiente, placeat incidunt quasi ab nostrum distinctio aliquam quisquam itaque porro vitae consequatur illum culpa debitis delectus aliquid! Unde, nesciunt veniam.</p>
+        <h4>Lorem ipsum dolor sit</h4>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Suscipit aliquid non quod natus minima voluptatem? Minima minus consectetur, harum adipisci, mollitia, corporis est unde architecto autem maxime ipsam porro modi ad omnis voluptas deleniti ut labore repellat voluptatum? Libero exercitationem aut maiores ipsa voluptates, iusto, neque molestiae alias voluptatibus at aliquid fuga iste sapiente. Tempora illum recusandae at repellendus vel quo porro rerum, natus ratione, optio, provident amet consequuntur a debitis magni placeat voluptate quibusdam deleniti inventore deserunt explicabo suscipit quis. Doloremque eaque commodi esse omnis reprehenderit nisi temporibus aperiam, nesciunt illo qui dicta minus consequuntur quia suscipit error maxime ratione eveniet mollitia magnam explicabo. Itaque similique tempore autem expedita mollitia cumque, porro numquam magni in aut necessitatibus ipsum perferendis? Error necessitatibus nulla, totam inventore quas consequuntur beatae. Neque et sit nulla rerum hic voluptatem quia, excepturi quasi eveniet dolorum dolorem pariatur quibusdam adipisci itaque vel sunt. Architecto, alias ratione?</p>
+        <h4>Lorem ipsum.</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus debitis omnis recusandae ea. Nulla optio, praesentium itaque eligendi corrupti, facilis saepe nobis deserunt voluptatibus assumenda repellat eius nesciunt tempore labore quidem voluptate incidunt ratione molestias dolorem exercitationem pariatur quae. Voluptas cupiditate sapiente delectus? Exercitationem molestias quo laboriosam in provident natus debitis, magnam omnis expedita, repudiandae, repellendus eum maiores nihil repellat tempore beatae mollitia. Totam alias excepturi dignissimos voluptatibus doloremque nesciunt aliquam maiores laboriosam, vel, voluptate nemo dolor. Libero, id at harum, dolor nesciunt aliquam aut, sint velit facere est dignissimos?</p>
+        <h4>Lorem ipsum dolor sit amet.</h4>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolore officiis velit ab eaque enim perferendis nemo perspiciatis eos nulla neque. Magnam quis quam totam voluptatibus? Ut architecto vel dignissimos facere debitis dolor provident magni error suscipit eum ipsum molestias eligendi natus vero, pariatur doloremque labore similique nam eos! Culpa magnam maiores veniam rem, mollitia voluptatem iure est quos possimus assumenda. Accusamus eum corporis quidem odio placeat ipsum praesentium illum non suscipit delectus incidunt nihil eaque dolor id aliquam amet ut, natus totam facilis officiis nulla sapiente repellendus quisquam. Rem, laboriosam corporis aut sit repellendus enim, deserunt quaerat qui quidem numquam consequatur possimus obcaecati perferendis distinctio impedit tempore doloribus repellat libero nisi nihil beatae. Illo molestias quidem amet obcaecati excepturi sed fuga consequuntur adipisci aut et ipsum ullam eos, molestiae rem ut libero enim suscipit error odio fugiat temporibus vitae ratione pariatur? Dolorum voluptate delectus corrupti quam labore odio beatae, accusantium, rerum adipisci facere dignissimos, voluptatibus fugit? Ut facere et accusantium, ea magnam similique quibusdam fuga necessitatibus nesciunt.</p>
+        <h4>Lorem ipsum.</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus debitis omnis recusandae ea. Nulla optio, praesentium itaque eligendi corrupti, facilis saepe nobis deserunt voluptatibus assumenda repellat eius nesciunt tempore labore quidem voluptate incidunt ratione molestias dolorem exercitationem pariatur quae. Voluptas cupiditate sapiente delectus? Exercitationem molestias quo laboriosam in provident natus debitis, magnam omnis expedita, repudiandae, repellendus eum maiores nihil repellat tempore beatae mollitia. Totam alias excepturi dignissimos voluptatibus doloremque nesciunt aliquam maiores laboriosam, vel, voluptate nemo dolor. Libero, id at harum, dolor nesciunt aliquam aut, sint velit facere est dignissimos?</p>
+        <h4>Lorem ipsum dolor sit amet.</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui vitae assumenda perferendis velit necessitatibus, soluta sed ratione minus? Assumenda in quo reiciendis animi facere placeat non temporibus quasi debitis nulla. Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor dolorem repudiandae quia culpa quasi similique asperiores odit sunt fugiat harum sint veritatis voluptates ipsam eos dolore iure, possimus molestiae cupiditate. Debitis sapiente odio voluptatibus consequuntur ipsa deleniti dolor, laborum nihil quo ipsum explicabo iure necessitatibus ab voluptatum natus nam, tempora modi! Ducimus, expedita nostrum quae, nobis, quam cum dolor dolorem tenetur aspernatur quasi velit omnis veritatis? Delectus alias accusamus tempora itaque sapiente quaerat fugit obcaecati, consequatur ipsam reiciendis cum repellat vero, quas explicabo laboriosam! Vel, natus! Ex, veritatis quae laudantium tenetur est fuga eaque eos expedita voluptate repellat. Consectetur magnam labore cupiditate expedita debitis commodi inventore enim autem tempore reiciendis voluptatibus assumenda quisquam facere, necessitatibus at quos ipsam ratione fuga!</p>
+    </section>
+
+<!-- Footer -->
+<footer class="footer section">
+
+    <div class="footer-container">
+        
+        <div class="company-data logo">
+            <a href="#">
+                <h2 class="">Rainbow</h2>
+            </a>
+            <p class="company-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Facere, iure. Harum, animi dolores, nam, ad magni expedita.</p>
+            
+            <ul class="list social-media">
+                <li class="list-item">
+                    <a href="#" class="list-link"><i class="ri-instagram-line"></i></a>
+                </li>
+                <li class="list-item">
+                    <a href="#" class="list-link"><i class="ri-facebook-circle-line"></i></a>
+                </li>
+                <li class="list-item">
+                    <a href="#" class="list-link"><i class="ri-twitter-line"></i></a>
+                </li>
+                <li class="list-item">
+                    <a href="#" class="list-link"><i class="ri-pinterest-line"></i></a>
+                </li>
+            </ul>
+
+            <span class="copyright-notice">&copy;2024 Rainbow. All rights reserved.</span>
+        </div>
+
+        <div>
+            <h6 class="title footer-title">Useful links</h6>
+            
+            <ul class="footer-list list">
+                <li class="list-item">
+                    <a href="#" class="list-link"  onclick="openSignInModal()">Sign Up/Sign In</a>
+                </li>
+                <li class="list-item">
+                    <a href="#" class="list-link">Membership</a>
+                </li>
+                <li class="list-item">
+                    <a href="#" class="list-link">F.A.Q</a>
+                </li>
+                <li class="list-item">
+                    <a href="#" class="list-link">Tags</a>
+                </li>
+            </ul>
+
+        </div>
+
+        <div>
+            <h6 class="title footer-title">Company</h6>
+            
+            <ul class="footer-list list">
+                <li class="list-item">
+                    <a href="#" class="list-link">Contact us</a>
+                </li>
+                <li class="list-item">
+                    <a href="./terms-and-conditions.html" class="list-link">Terms &amp; Conditions</a>
+                </li>
+                <li class="list-item">
+                    <a href="./privacy-policy.html" class="list-link">Privacy Policy</a>
+                </li>
+                <li class="list-item">
+                    <a href="./privacy-policy.html" class="list-link">Cookie Settings</a>
+                </li>
+            </ul>
+
+        </div>
+
+    </div>
+    
+</footer>
+
+
+
+<script src="./landing-page.js"></script>
+</body>
+</html>
